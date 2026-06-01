@@ -1,0 +1,24 @@
+{
+  "name": "open-finder",
+  "displayName": "Open in Finder",
+  "description": "クリックで現在のフォルダをFinderで開く",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "open-finder.openInFinder",
+        "title": "Open in Finder"
+      }
+    ]
+  }
+}
